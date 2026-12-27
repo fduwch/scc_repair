@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software or score-replay archive, please cite the accompanying manuscript."
+title: "SCC-Repair: Core Reference Implementation and Elliptic2 Score-Replay Archive"
+type: software
+authors:
+  - family-names: "You"
+    given-names: "Ziru"
+    affiliation: "School of Information Engineering, Wenzhou Business College, Wenzhou, Zhejiang, China"
+    email: "youziru@wzbc.edu.cn"
+license: MIT
+version: "1.1.0"
+date-released: "2026-12-27"
+repository-code: "https://github.com/fduwch/scc_repair"
+keywords:
+  - Bitcoin
+  - Anti-money laundering
+  - Subgraph classification
+  - Strongly connected components
+  - Alert triage
+  - Entity exposure
